@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>אודות — שם מלא</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__name">שם מלא</span>
+        <span class="brand__tag">אודות</span>
+      </a>
+      <nav class="nav" aria-label="ניווט">
+        <a class="nav__link" href="index.html#work">עבודות</a>
+        <a class="nav__link" href="index.html#contact">צור קשר</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="two-col">
+        <div>
+          <h1>אודות</h1>
+          <p class="muted">
+            כתוב כאן את הסיפור שלך: תחומי התמחות, סוגי פרויקטים, תפקידים,
+            איך אתה עובד, ומה הערך שאתה מביא לפרויקט.
+          </p>
+
+          <h2>התמחויות</h2>
+          <ul class="list">
+            <li>בנייה רוויה לביצוע</li>
+            <li>תיאום מערכות</li>
+            <li>תהליכי BIM וסטנדרטיזציה</li>
+            <li>הובלת צוותים ותקשורת מול יועצים</li>
+          </ul>
+
+          <h2>המלצות</h2>
+          <div class="quotes">
+            <blockquote>
+              “משפט המלצה קצר כאן…”
+              <cite>— שם, תפקיד/חברה</cite>
+            </blockquote>
+            <blockquote>
+              “עוד משפט המלצה…”
+              <cite>— שם, תפקיד/חברה</cite>
+            </blockquote>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>פרטים מהירים</h3>
+          <p class="muted">
+            <strong>מיקום:</strong> ישראל<br />
+            <strong>כלים:</strong> Revit, AutoCAD, SketchUp<br />
+            <strong>תחומי עניין:</strong> מעטפת, פרטי ביצוע, תהליכים
+          </p>
+          <a class="btn" href="index.html#contact">צור קשר</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> שם מלא.</p>
+      <a href="index.html">בית</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
